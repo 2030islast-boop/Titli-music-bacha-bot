@@ -34,4 +34,5 @@ async def help_command(client, message: Message):
         "/queue - Show queue"
     )
 
-app.run()
+if __name__ == "__main__":
+    app.run()
